@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <Resource
+        name="jdbc/ContactDB"
+        auth="Container"
+        type="com.zaxxer.hikari.HikariDataSource"
+        factory="com.zaxxer.hikari.HikariJNDIFactory"
+        jdbcUrl="jdbc:mysql://localhost:3306/contactdb?useSSL=false&amp;serverTimezone=UTC"
+        dataSource.user="root"
+        dataSource.password="Harshini@2007"
+        maximumPoolSize="20"
+        connectionTimeout="30000"
+        connectionTestQuery="SELECT 1"
+    />
+</Context>
